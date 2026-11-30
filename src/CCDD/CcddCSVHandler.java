@@ -3324,20 +3324,20 @@ public class CcddCSVHandler extends CcddImportExportSupportHandler implements Cc
     {
         StringBuilder outData = new StringBuilder();
 
-        if (searchKey == CSVTags.INPUT_TYPE.getTag()
-                || searchKey == CSVTags.TABLE_TYPE.getTag()
-                || searchKey == CSVTags.DATA_TYPE.getTag()
-                || searchKey == CSVTags.MACRO.getTag()
-                || searchKey == CSVTags.GROUP.getTag()
-                || searchKey == CSVTags.SCRIPT_ASSOCIATION.getTag()
-                || searchKey == CSVTags.TELEM_SCHEDULER_DATA.getTag()
-                || searchKey == CSVTags.TELEM_SCHEDULER_COMMENTS.getTag()
-                || searchKey == CSVTags.APP_SCHEDULER_DATA.getTag()
-                || searchKey == CSVTags.APP_SCHEDULER_COMMENTS.getTag()
-                || searchKey == CSVTags.RESERVED_MSG_IDS.getTag()
-                || searchKey == CSVTags.PROJECT_DATA_FIELD.getTag()
-                || searchKey == CSVTags.NAME_TYPE.getTag()
-                || searchKey == CSVTags.DBU_INFO.getTag())
+        if (searchKey.equals(CSVTags.INPUT_TYPE.getTag())
+                || searchKey.equals(CSVTags.TABLE_TYPE.getTag())
+                || searchKey.equals(CSVTags.DATA_TYPE.getTag())
+                || searchKey.equals(CSVTags.MACRO.getTag())
+                || searchKey.equals(CSVTags.GROUP.getTag())
+                || searchKey.equals(CSVTags.SCRIPT_ASSOCIATION.getTag())
+                || searchKey.equals(CSVTags.TELEM_SCHEDULER_DATA.getTag())
+                || searchKey.equals(CSVTags.TELEM_SCHEDULER_COMMENTS.getTag())
+                || searchKey.equals(CSVTags.APP_SCHEDULER_DATA.getTag())
+                || searchKey.equals(CSVTags.APP_SCHEDULER_COMMENTS.getTag())
+                || searchKey.equals(CSVTags.RESERVED_MSG_IDS.getTag())
+                || searchKey.equals(CSVTags.PROJECT_DATA_FIELD.getTag())
+                || searchKey.equals(CSVTags.NAME_TYPE.getTag())
+                || searchKey.equals(CSVTags.DBU_INFO.getTag()))
         {
             int beginIndex = data.toString().indexOf(searchKey + "\n");
 

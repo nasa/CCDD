@@ -59,7 +59,7 @@ public class CcddConstants
 {
     // CCDD author and contributors
     protected static final String CCDD_AUTHOR = "NASA JSC: ER6/Kevin McCluney";
-    protected static final String CCDD_CONTRIBUTORS = "Daniel A. Silver, Nolan Walsh, Bryan Willis";
+    protected static final String CCDD_CONTRIBUTORS = "Robert L. Hirsh, Daniel A. Silver, Nolan Walsh, Bryan Willis";
 
     // Create the database driver class name
     protected static final String DATABASE_DRIVER = "org.postgresql.Driver";

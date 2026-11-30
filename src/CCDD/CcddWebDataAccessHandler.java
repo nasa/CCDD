@@ -352,6 +352,48 @@ public class CcddWebDataAccessHandler extends AbstractHandler
                 // Set the maximum level flag if only root table information is requested
                 isMaxLevel = component.equals("root_table");
 
+                // Check if a table name is provided
+                if (!attributeAndName[1].isEmpty())
+                {
+                    // Use the attribute to determine the requests that use the table name
+                    switch (attributeAndName[0])
+                    {
+                        case "all":
+                        case "":
+                        case "data":
+                        case "description":
+                        case "fields":
+                        case "size":
+                            // Get the list of all data table names
+                            List<String> tableNameList = getTableList();
+
+                            boolean isFound = false;
+
+                            // Check that at least one table exists in the project database
+                            if (!tableNameList.isEmpty())
+                            {
+                                // Step through each table name
+                                for (String name : tableNameList)
+                                {
+                                    // Check if the table exists
+                                    if (attributeAndName[1].equals(name))
+                                    {
+                                        isFound = true;
+                                        break;
+                                    }
+                                }
+                            }
+
+                            // Throw an exception if the table name is invalid
+                            if (!isFound)
+                            {
+                                throw new CCDDException("Unrecognized table name '" + attributeAndName[1] + "'");
+                            }
+
+                            break;
+                    }
+                }
+
                 // Use the attribute to determine the request
                 switch (attributeAndName[0])
                 {

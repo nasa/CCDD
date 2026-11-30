@@ -17,6 +17,16 @@ _Note: The master branch contains_ **CCDD version 1**_, which is superseded by_ 
 
 * Beginning with CCDD version 2.1.2 Python 3 is supported
 
+*** Version 2.1.15 has been released **
+Below is a brief description of what has changed in version 2.1.15
+* Added check on table name validity in CcddWebDataAccessHandler (for preventing buffer overflow attacks)
+* Implement fix from issue #124 (using ".equals" instead of "==" when comparing strings)
+* Updated file permissions for "Docs" folder to not have the "x" set (see issue #100)
+
+*** Version 2.1.14 has been released **
+Below is a brief description of what has changed in version 2.1.14
+* Removed HTML from halt dialog progress bar (bugfix)
+
 *** Version 2.1.13 has been released **
 
 Below is a brief description of what has changed in version 2.1.13
